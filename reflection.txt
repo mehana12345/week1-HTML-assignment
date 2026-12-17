@@ -1,0 +1,25 @@
+HTML Fundamentals – Reflection & Learning
+
+1. What did I learn?
+
+I learned the basics of HTML and how to create a webpage using HTML tags. I learned about headings, paragraphs, links, images, lists, tables, and forms.
+
+2. What did I understand?
+
+I understood the basic structure of an HTML document, including DOCTYPE, html, head, title, and body tags. I also learned about semantic HTML elements such as header, nav, main, section, article, and footer.
+
+3. What was difficult for me?
+
+At first, remembering HTML tags and understanding their uses was a little difficult. But by practising, I improved my understanding.
+
+4. What did I enjoy?
+
+I enjoyed creating webpages and viewing my HTML output in the browser.
+
+5. What will I learn next?
+
+Next, I want to learn CSS and JavaScript to make my webpages more attractive and interactive.
+
+Conclusion:
+
+This assignment helped me understand the basics of HTML. I gained practical knowledge by creating different webpages.
